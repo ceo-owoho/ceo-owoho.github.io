@@ -6,15 +6,36 @@
     <description>Recent content in Programming on CEO&#39;s Notes</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Wed, 18 Nov 2026 08:11:52 +0700</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 13:19:56 +0700</lastBuildDate>
     <atom:link href="http://localhost:1313/categories/programming/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Git - Batalkan Perubahan dan Kembali ke Keadaan Git Pull</title>
+      <link>http://localhost:1313/posts/git-batalkan-perubahan-kembali-ke-git-pull/</link>
+      <pubDate>Thu, 17 Dec 2026 13:19:56 +0700</pubDate>
+      <guid>http://localhost:1313/posts/git-batalkan-perubahan-kembali-ke-git-pull/</guid>
+      <description>&lt;p&gt;&lt;img alt=&#34;github&#34; loading=&#34;lazy&#34; src=&#34;http://localhost:1313/posts/git-batalkan-perubahan-kembali-ke-git-pull/github_image.jpg&#34;&gt;&lt;/p&gt;
+&lt;p&gt;Sebagai &lt;em&gt;programmer newbie&lt;/em&gt; sering kali aku mengedit dokumen tidak hanya pada 1 perangkat. Kadang di hape, kadang di PC, di Laptop A, kadang di Laptop B. Untuk itu aku menginstall Git di semua perangkat yang aku gunakan.
+Gunanya apa?.Ya itu tadi, agar bisa mengedit 1 &lt;em&gt;proyek&lt;/em&gt; di pada hampir setiap keadaan.
+Caranya buat repo awal di suatu perangkat, misal di PC kemudian tambahkan &lt;em&gt;remote repo&lt;/em&gt; ke akun &lt;em&gt;Github&lt;/em&gt;. Selanjutnya di perangkat lain yang akan digunakan untuk mengedit, misal di Hape lakukan &lt;em&gt;git clone&lt;/em&gt; atas repo di Github tadi. Begitu pula jika ingin melakukan editing di Laptop A.
+Untuk detail caranya, akan aku bahas di lain kesempatan.
+kali ini aku membahas skenario sebagai berikut :
+Kamu telah melakukan &lt;em&gt;git pull origin main&lt;/em&gt; dari repo Git di Github. Selanjutnya kamu melakukan banyak perubahan pada proyek tadi dan termasuk melakukan &lt;em&gt;save&lt;/em&gt; atas perubahan tadi. Kamu coba jalankan aplikasi dan ternyata tetap error dan ga ketemu solusinya. Akhirnya kamu memutuskan untuk membatalkan seluruh perubahan dan ingin kembali ke titik sesaat setelah perintah g_it pull origin main_ dijalankan sehingga proyek kembali ke awal.
+Gimana caranya ?&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Mengatasi Jam Windows Error setelah Instal Linux</title>
       <link>http://localhost:1313/posts/jam-windows-ngawur-setelah-instal-linux/</link>
       <pubDate>Wed, 18 Nov 2026 08:11:52 +0700</pubDate>
       <guid>http://localhost:1313/posts/jam-windows-ngawur-setelah-instal-linux/</guid>
-      <description>&lt;p&gt;Sebenarnya bukan error sih, tapi setting awal yang sudah tepat, berubah mengunakan zona waktu yang tidak tepat.
-Jadi kejadian ini bermula ketika aku memutuskan untuk meng-install &lt;em&gt;Zorin OS&lt;/em&gt; pada laptop _T470s_ku. Sebelumnya pada laptop ini sudah terinstal Windows 11.&lt;/p&gt;</description>
+      <description>&lt;p&gt;&lt;img alt=&#34;dual-boot&#34; loading=&#34;lazy&#34; src=&#34;http://localhost:1313/posts/jam-windows-ngawur-setelah-instal-linux/dual-boot.png&#34;&gt;
+Sebenarnya bukan error sih, tapi setting awal yang sudah tepat, berubah mengunakan zona waktu yang tidak tepat.&lt;/p&gt;
+&lt;p&gt;Jadi kejadian ini bermula ketika aku memutuskan untuk meng-install &lt;em&gt;Zorin OS&lt;/em&gt; pada laptop &lt;em&gt;Lenovo&lt;/em&gt; &lt;em&gt;T470s&lt;/em&gt; ku. Seperti PC dan laptopku yang lain, aku selalu tergoda untuk membuat &lt;em&gt;dual-boot&lt;/em&gt; dengan Linux.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Laptop ASUS (&lt;em&gt;Windows 10 - Ubuntu&lt;/em&gt;)&lt;/li&gt;
+&lt;li&gt;PC Rakitan (&lt;em&gt;Windows 10 - Ubuntu&lt;/em&gt;)&lt;/li&gt;
+&lt;li&gt;Laptop HP 245 G7 (&lt;em&gt;Windows 11 - Linux-Lite&lt;/em&gt;)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Kemudian aku ingin juga melakukan &lt;em&gt;dual-boot&lt;/em&gt; dengan &lt;em&gt;Lubuntu&lt;/em&gt; di laptop &lt;em&gt;Lenovo T470s&lt;/em&gt;. Sebelumnya pada laptop ini sudah terinstal Windows 11, namun karena ada kendala saat instalasi &lt;em&gt;Lubuntu&lt;/em&gt; ini, aku kemudian beralih ke &lt;em&gt;Zorin OS&lt;/em&gt;.&lt;/p&gt;</description>
     </item>
     <item>
       <title>Menghapus File berdasarkan Usia file di Hosting</title>

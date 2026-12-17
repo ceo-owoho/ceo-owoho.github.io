@@ -128,12 +128,30 @@
 
 <article class="post-entry tag-entry"> 
   <header class="entry-header">
+    <h2 class="entry-hint-parent">Git - Batalkan Perubahan dan Kembali ke Keadaan Git Pull
+    </h2>
+  </header>
+  <div class="entry-content">
+    <p>
+Sebagai programmer newbie sering kali aku mengedit dokumen tidak hanya pada 1 perangkat. Kadang di hape, kadang di PC, di Laptop A, kadang di Laptop B. Untuk itu aku menginstall Git di semua perangkat yang aku gunakan. Gunanya apa?.Ya itu tadi, agar bisa mengedit 1 proyek di pada hampir setiap keadaan. Caranya buat repo awal di suatu perangkat, misal di PC kemudian tambahkan remote repo ke akun Github. Selanjutnya di perangkat lain yang akan digunakan untuk mengedit, misal di Hape lakukan git clone atas repo di Github tadi. Begitu pula jika ingin melakukan editing di Laptop A. Untuk detail caranya, akan aku bahas di lain kesempatan. kali ini aku membahas skenario sebagai berikut : Kamu telah melakukan git pull origin main dari repo Git di Github. Selanjutnya kamu melakukan banyak perubahan pada proyek tadi dan termasuk melakukan save atas perubahan tadi. Kamu coba jalankan aplikasi dan ternyata tetap error dan ga ketemu solusinya. Akhirnya kamu memutuskan untuk membatalkan seluruh perubahan dan ingin kembali ke titik sesaat setelah perintah g_it pull origin main_ dijalankan sehingga proyek kembali ke awal. Gimana caranya ?
+...</p>
+  </div>
+  <footer class="entry-footer">
+
+<span title='2026-12-17 13:19:56 +0700 +07'>December 17, 2026</span></footer>
+  <a class="entry-link" aria-label="post link to Git - Batalkan Perubahan dan Kembali ke Keadaan Git Pull" href="http://localhost:1313/posts/git-batalkan-perubahan-kembali-ke-git-pull/"></a>
+</article>
+
+<article class="post-entry tag-entry"> 
+  <header class="entry-header">
     <h2 class="entry-hint-parent">Mengatasi Jam Windows Error setelah Instal Linux
     </h2>
   </header>
   <div class="entry-content">
-    <p>Sebenarnya bukan error sih, tapi setting awal yang sudah tepat, berubah mengunakan zona waktu yang tidak tepat. Jadi kejadian ini bermula ketika aku memutuskan untuk meng-install Zorin OS pada laptop _T470s_ku. Sebelumnya pada laptop ini sudah terinstal Windows 11.
-</p>
+    <p> Sebenarnya bukan error sih, tapi setting awal yang sudah tepat, berubah mengunakan zona waktu yang tidak tepat.
+Jadi kejadian ini bermula ketika aku memutuskan untuk meng-install Zorin OS pada laptop Lenovo T470s ku. Seperti PC dan laptopku yang lain, aku selalu tergoda untuk membuat dual-boot dengan Linux.
+Laptop ASUS (Windows 10 - Ubuntu) PC Rakitan (Windows 10 - Ubuntu) Laptop HP 245 G7 (Windows 11 - Linux-Lite) Kemudian aku ingin juga melakukan dual-boot dengan Lubuntu di laptop Lenovo T470s. Sebelumnya pada laptop ini sudah terinstal Windows 11, namun karena ada kendala saat instalasi Lubuntu ini, aku kemudian beralih ke Zorin OS.
+...</p>
   </div>
   <footer class="entry-footer">
 
@@ -279,24 +297,6 @@ path_asal = &#34;D:\folder_utama\sub_dir\myfile.jpg&#34;mypath = Path(path_asal
 
 <span title='2026-07-15 12:32:33 +0700 +07'>July 15, 2026</span></footer>
   <a class="entry-link" aria-label="post link to Manajemen File dengan Pathlib" href="http://localhost:1313/posts/manajemen-file-dengan-pathlib/"></a>
-</article>
-
-<article class="post-entry tag-entry"> 
-  <header class="entry-header">
-    <h2 class="entry-hint-parent">Mengganti Teks pada Semua File dengan Bash
-    </h2>
-  </header>
-  <div class="entry-content">
-    <p>
-Suatu saat aku ingin menggabungkan isi seluruh file teks menjadi satu file teks baru. Hal ini terlaksana dengan menggunakan script Python berikut :
-import globimport shutilfiles = glob.glob(&#34;*.txt&#34;)with open(&#34;gabungan.txt&#34;, &#34;wb&#34;) as outfile:for fname in files:with open(fname, &#34;rb&#34;) as infile:shutil.copyfileobj(infile, outfile) Jika script di atas dijalankan pada suatu direktori maka isi semua file .txt yang ada pada direktori tersebut akan di-copy-paste ke file gabungan.txt.
-Namun ternyata ada banyak frasa/kata yang harus dihilangkan atau diganti. Jika hal ini dilakukan hanya pada gabungan.txt tanpa melakukan penggantian pada setiap file .txt di direktori, tentunya hal ini akan sia-sia. Jadi aku harus mencari cara mengganti teks terlarang pada setiap file .txt tanpa membuka file satu per satu. Untungnya setelah browsing aku temukan script Bash berikut :
-...</p>
-  </div>
-  <footer class="entry-footer">
-
-<span title='2026-07-14 20:06:00 +0700 +07'>July 14, 2026</span></footer>
-  <a class="entry-link" aria-label="post link to Mengganti Teks pada Semua File dengan Bash" href="http://localhost:1313/posts/mengganti-teks-pada-semua-file-dengan-bash/"></a>
 </article>
 <footer class="page-footer">
   <nav class="pagination">
